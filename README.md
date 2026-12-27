@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mohamed Awad 👋
 
-<!--
-**mohamedhandk7-sudo/mohamedhandk7-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student at Mansoura University.
 
-Here are some ideas to get you started:
+I'm passionate about Data Science and Machine Learning, with a focus on building practical projects and extracting meaningful insights from data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Machine Learning
+- Data Analysis
+- Python
+- SQL
+- Data Visualization
+
+### Technical Skills
+- Python
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Scikit-learn
+- SQL
+- Power BI
+
+### Areas of Interest
+- Machine Learning Engineering
+- Data Science
+- Exploratory Data Analysis
+- Predictive Modeling
+
+### Connect With Me
+- LinkedIn: [www.linkedin.com/in/mohamed-awad-92669a384]
+- Email: [mohamedhandk7@gmail.com]
